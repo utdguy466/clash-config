@@ -13,4 +13,4 @@ proxy-groups:
       - "SOCKS5-1"
 
 rules:
-  - MATCH,AUTO
+  - MATCH,SOCK5
