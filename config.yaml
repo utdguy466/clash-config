@@ -1,0 +1,16 @@
+proxies:
+  - name: "SOCKS5-1"
+    type: socks5
+    server: 46.203.77.112
+    port: 48582
+    username: RflGESi2PcOXnUB
+    password: LeW0bvNezsAd6Zk
+
+proxy-groups:
+  - name: "AUTO"
+    type: select
+    proxies:
+      - "SOCKS5-1"
+
+rules:
+  - MATCH,AUTO
