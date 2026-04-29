@@ -12,5 +12,5 @@ proxy-groups:
     proxies:
       - "SOCKS5-1"
 
-rules:GEOIP,CN,DIRECT
+rules: GEOIP,CN,DIRECT
 MATCH,Proxy
